@@ -23,7 +23,6 @@ async function saveToCloud() {
     seen_first_snow: state.seen_first_snow,
     userIp: userIp,
     username: state.username,
-    hat: state.hat
     };
 
   try {
